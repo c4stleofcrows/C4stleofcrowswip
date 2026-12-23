@@ -1,5 +1,8 @@
 # C4stleofcrowswip
-Mrrp
+some ponies I’m commonly seen as: 
+Order: Robbie Reyes(Ghost Rider), Ace the Bathound, Harvey Dent(Two Face), Bucky Barnes(The Winter Soldier), Kurt Wagner(Nightcrawler), Frank Castle(Punisher)
+
+
 <img width="204" height="228" alt="image" src="https://github.com/user-attachments/assets/e6fb6fd9-6c91-4711-a391-59c5c15a7da0" />
 <img width="184" height="212" alt="image" src="https://github.com/user-attachments/assets/9f1a6678-52ca-4fb1-ba68-adcb1e7aeb1d" />
 <img width="176" height="216" alt="image" src="https://github.com/user-attachments/assets/e64f8e71-9fdf-454a-bf75-f0426fe4f418" />
