@@ -9,4 +9,5 @@ Order: Robbie Reyes(Ghost Rider), Ace the Bathound, Harvey Dent(Two Face), Bucky
 <img width="188" height="260" alt="image" src="https://github.com/user-attachments/assets/aa75b543-2585-47f3-8a8f-bcc6eef29dbc" />
 <img width="256" height="224" alt="image" src="https://github.com/user-attachments/assets/d3bd67ac-f1d1-4024-ba21-f2a57b9f16b2" />
 <img width="172" height="232" alt="image" src="https://github.com/user-attachments/assets/af8ec6d3-706b-4fee-b79a-14d99c8ecfd6" />
+<img width="204" height="284" alt="image" src="https://github.com/user-attachments/assets/4f7955d9-ec50-4ae6-9ce3-0f9d5ed3bc95" />
 
